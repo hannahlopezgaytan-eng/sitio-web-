@@ -1,0 +1,2132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YERENZI — Creative Studio | Haute Social &amp; Editorial Marketing</title>
+  <meta name="description" content="En Yerenzi ayudamos a marcas contemporáneas y negocios con alma a comunicar su esencia auténtica mediante contenido creativo, dirección de arte editorial y producción audiovisual.">
+  <link rel="icon" type="image/png" href="img/logo-yerenzi.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-base: #240817;
+      --bg-alt: #2b0c1e;
+      --bg-footer: #1f0614;
+      --bg-header: rgba(40, 10, 28, 0.9);
+      --card: #340e23;
+      --card-2: #390f25;
+      --card-input: #3d1129;
+      --btn-sec: #3a0f26;
+      --border: #521735;
+      --border-soft: #561a3b;
+      --border-card: #591b3d;
+      --border-strong: #631c41;
+      --accent: #d93562;
+      --accent-hover: #b82b52;
+      --accent-soft: #ffb2bc;
+      --accent-pale: #ffd9dd;
+      --text: #ffffff;
+      --text-muted: #f3cdd7;
+      --text-label: #f0c8d3;
+      --serif: 'Playfair Display', Georgia, serif;
+      --sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --radius: 16px;
+      --radius-sm: 12px;
+      --radius-btn: 8px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
+
+    body {
+      background-color: var(--bg-base);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--accent-soft);
+      outline-offset: 3px;
+    }
+
+    .container {
+      max-width: 1184px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--serif);
+      color: var(--text);
+      line-height: 1.15;
+    }
+
+    .pill-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 14px;
+      border-radius: 9999px;
+      background: var(--card-2);
+      border: 1px solid var(--border-strong);
+      color: var(--accent-soft);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 48px;
+      padding: 14px 28px;
+      border-radius: var(--radius-btn);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      border: 1px solid transparent;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--text);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background-color: var(--btn-sec);
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .btn-secondary:hover {
+      background-color: #4a1431;
+      border-color: var(--accent-soft);
+    }
+
+    /* Header */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: var(--bg-header);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .brand img {
+      width: 27px;
+      height: 32px;
+      object-fit: contain;
+    }
+
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 1.375rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--text);
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .main-nav a {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: color 0.2s ease;
+    }
+
+    .main-nav a:hover,
+    .main-nav a.active {
+      color: var(--text);
+    }
+
+    .header-cta {
+      padding: 10px 20px;
+      min-height: 44px;
+      font-size: 0.875rem;
+      flex-shrink: 0;
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      align-items: center;
+      justify-content: center;
+      background: var(--card-2);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-btn);
+      color: var(--text);
+    }
+
+    /* Mobile Nav Drawer */
+    .mobile-nav {
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      padding: 16px 24px 24px;
+      background: var(--bg-base);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mobile-nav.open {
+      display: flex;
+    }
+
+    .mobile-nav a {
+      padding: 12px 14px;
+      border-radius: var(--radius-btn);
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .mobile-nav a:hover {
+      background: var(--card);
+      color: var(--text);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 136px 0 112px;
+      background:
+        radial-gradient(ellipse 90% 110% at 50% -15%, rgba(175, 32, 78, 0.34), rgba(175, 32, 78, 0) 70%),
+        var(--bg-base);
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-title {
+      font-size: clamp(2.25rem, 4.4vw, 3.5rem);
+      font-weight: 600;
+      line-height: 1.14;
+      margin-bottom: 24px;
+    }
+
+    .hero-title .lead-line {
+      display: block;
+      color: var(--accent-soft);
+      font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+      font-style: italic;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    .hero-desc {
+      color: var(--text-muted);
+      font-size: 1.0625rem;
+      max-width: 576px;
+      margin-bottom: 32px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      max-width: 512px;
+    }
+
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+    }
+
+    .stat-number {
+      font-family: var(--serif);
+      font-size: 1.75rem;
+      font-weight: 600;
+      line-height: 1.15;
+      margin-bottom: 6px;
+    }
+
+    .stat-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--text-label);
+      text-transform: uppercase;
+      line-height: 1.35;
+    }
+
+    /* Hero Visual Mosaic */
+    .hero-mosaic {
+      position: relative;
+      padding-bottom: 28px;
+    }
+
+    .hero-visual-card {
+      position: relative;
+      background: var(--card);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .hero-visual-card img {
+      width: 100%;
+      height: 460px;
+      object-fit: cover;
+    }
+
+    .floating-overlay-badge {
+      position: absolute;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      background: rgba(42, 11, 29, 0.94);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .badge-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .badge-icon-circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 9999px;
+      background: rgba(217, 53, 98, 0.25);
+      border: 1px solid rgba(217, 53, 98, 0.5);
+      display: grid;
+      place-items: center;
+      color: var(--accent-soft);
+      flex-shrink: 0;
+    }
+
+    .badge-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .badge-sub {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    .year-pill {
+      padding: 4px 12px;
+      border-radius: 9999px;
+      background: var(--accent);
+      color: var(--text);
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+
+    .hero-float-stat {
+      position: absolute;
+      top: 24px;
+      right: -18px;
+      background: #3c1028;
+      border: 1px solid #691e45;
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
+    }
+
+    .hero-float-story {
+      position: absolute;
+      left: -20px;
+      bottom: 0;
+      max-width: 235px;
+      background: var(--accent-hover);
+      border: 1px solid rgba(255, 178, 188, 0.35);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
+    }
+
+    .story-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .hero-float-story p {
+      font-size: 0.8125rem;
+      color: #fdf0f3;
+      line-height: 1.4;
+    }
+
+    /* About / Nosotros */
+    .about {
+      padding: 96px 0;
+      background:
+        radial-gradient(ellipse 80% 100% at 10% 20%, rgba(150, 28, 67, 0.22), rgba(150, 28, 67, 0) 70%),
+        var(--bg-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .about-collage {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+
+    .collage-col {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .collage-col.offset {
+      margin-top: 28px;
+    }
+
+    .collage-img-card {
+      background: var(--card);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+    }
+
+    .collage-img-card img {
+      width: 100%;
+      height: 270px;
+      object-fit: cover;
+    }
+
+    .bespoke-card {
+      background: var(--card-2);
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius-sm);
+      padding: 22px;
+    }
+
+    .bespoke-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .bespoke-card p {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .loyalty-card {
+      background: var(--accent-hover);
+      border: 1px solid rgba(255, 178, 188, 0.35);
+      border-radius: var(--radius-sm);
+      padding: 20px;
+    }
+
+    .loyalty-num {
+      font-family: var(--serif);
+      font-size: 3.25rem;
+      font-weight: 700;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .loyalty-card p {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--accent-pale);
+      line-height: 1.4;
+    }
+
+    .about-content h2 {
+      font-size: clamp(2rem, 3.6vw, 2.5rem);
+      font-weight: 600;
+      margin: 16px 0 20px;
+    }
+
+    .about-content p {
+      color: var(--text-muted);
+      font-size: 1.0625rem;
+      margin-bottom: 16px;
+    }
+
+    .pillars-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .pillar-mini {
+      background: var(--card-2);
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+    }
+
+    .pillar-mini svg {
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .pillar-mini h3 {
+      font-family: var(--sans);
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .pillar-mini p {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+      margin-bottom: 0;
+      line-height: 1.45;
+    }
+
+    /* Services / Servicios */
+    .services {
+      padding: 96px 0;
+      background:
+        radial-gradient(ellipse 80% 90% at 50% 0%, rgba(140, 24, 62, 0.2), rgba(140, 24, 62, 0) 75%),
+        var(--bg-base);
+    }
+
+    .section-header-center {
+      text-align: center;
+      max-width: 768px;
+      margin: 0 auto 56px;
+    }
+
+    .section-header-center h2 {
+      font-size: clamp(2.1rem, 4.2vw, 3.25rem);
+      font-weight: 600;
+      margin: 14px 0 16px;
+    }
+
+    .section-header-center p {
+      color: var(--text-muted);
+      font-size: 1.0625rem;
+    }
+
+    .bento-services {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    .service-card {
+      background: var(--card);
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .service-card.span-7 { grid-column: span 7; }
+    .service-card.span-5 { grid-column: span 5; background: var(--card-2); border-color: var(--border-strong); }
+    .service-card.span-4 { grid-column: span 4; }
+
+    .service-card.featured {
+      background: linear-gradient(135deg, #961c43 0%, #591129 100%);
+      border-color: rgba(255, 178, 188, 0.35);
+    }
+
+    .service-icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius-sm);
+      background: var(--accent);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      margin-bottom: 16px;
+    }
+
+    .service-card.featured .service-icon-box {
+      background: var(--text);
+      color: var(--accent);
+    }
+
+    .service-kicker {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--accent-soft);
+      margin-bottom: 10px;
+    }
+
+    .service-card.featured .service-kicker {
+      color: var(--accent-pale);
+    }
+
+    .service-card h3 {
+      font-size: 1.5rem;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    .service-card.span-4 h3 {
+      font-size: 1.375rem;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.9375rem;
+      line-height: 1.6;
+    }
+
+    .service-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .service-tag {
+      padding: 5px 12px;
+      border-radius: 9999px;
+      background: var(--bg-base);
+      border: 1px solid var(--border);
+      color: var(--accent-soft);
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+
+    .service-link-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--accent-soft);
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+
+    .services-callout {
+      background: var(--card);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 36px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+    }
+
+    .services-callout h4 {
+      font-size: 1.5rem;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .services-callout p {
+      color: var(--text-muted);
+      font-size: 0.9375rem;
+    }
+
+    /* Portfolio / Portafolio */
+    .portfolio {
+      padding: 96px 0;
+      background:
+        radial-gradient(ellipse 90% 100% at 90% 30%, rgba(168, 30, 75, 0.22), rgba(168, 30, 75, 0) 70%),
+        var(--bg-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .portfolio-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 48px;
+      flex-wrap: wrap;
+    }
+
+    .portfolio-header h2 {
+      font-size: clamp(2.1rem, 4.2vw, 3.25rem);
+      font-weight: 600;
+      margin-top: 12px;
+    }
+
+    .filter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      min-height: 44px;
+      padding: 8px 18px;
+      border-radius: 9999px;
+      background: var(--card-2);
+      border: 1px solid var(--border-soft);
+      color: var(--text-muted);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent-soft);
+      color: var(--text);
+    }
+
+    .filter-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 24px;
+    }
+
+    .case-card {
+      background: var(--card);
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .case-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent-soft);
+    }
+
+    .case-card.hidden-by-filter {
+      display: none;
+    }
+
+    .case-card.span-7 { grid-column: span 7; }
+    .case-card.span-5 { grid-column: span 5; }
+
+    .case-media {
+      position: relative;
+      background: #2a0b1d;
+      overflow: hidden;
+    }
+
+    .case-media img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+    }
+
+    .case-media.contained {
+      padding: 28px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .case-media.contained img {
+      width: auto;
+      max-height: 360px;
+      object-fit: contain;
+      border-radius: var(--radius-sm);
+    }
+
+    .case-badge-cat {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      padding: 5px 12px;
+      border-radius: 9999px;
+      background: rgba(36, 8, 23, 0.88);
+      border: 1px solid var(--border-strong);
+      color: var(--accent-soft);
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+
+    .case-badge-metric {
+      position: absolute;
+      bottom: 16px;
+      right: 16px;
+      padding: 6px 14px;
+      border-radius: var(--radius-btn);
+      background: var(--accent);
+      color: var(--text);
+      font-size: 0.75rem;
+      font-weight: 700;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    .case-body {
+      padding: 28px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex: 1;
+    }
+
+    .case-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .case-kicker {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--accent-soft);
+    }
+
+    .case-year {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    .case-body h3 {
+      font-size: 1.5rem;
+      font-weight: 500;
+    }
+
+    .case-body p {
+      color: var(--text-muted);
+      font-size: 0.9375rem;
+      flex: 1;
+    }
+
+    .case-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(99, 28, 65, 0.45);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .case-arrow {
+      width: 36px;
+      height: 36px;
+      border-radius: 9999px;
+      background: var(--card-2);
+      border: 1px solid var(--border-strong);
+      display: grid;
+      place-items: center;
+      color: var(--accent-soft);
+      flex-shrink: 0;
+    }
+
+    /* Why Choose Us / Diferencial */
+    .differential {
+      padding: 104px 0;
+      background:
+        radial-gradient(ellipse 80% 100% at 50% 50%, rgba(168, 30, 75, 0.18), rgba(168, 30, 75, 0) 70%),
+        var(--bg-alt);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .diff-header {
+      max-width: 672px;
+      margin-bottom: 48px;
+    }
+
+    .diff-header h2 {
+      font-size: clamp(2.1rem, 4.2vw, 3.25rem);
+      font-weight: 600;
+      margin: 14px 0 16px;
+    }
+
+    .diff-header p {
+      color: var(--text-muted);
+      font-size: 1.0625rem;
+    }
+
+    .pillars-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-bottom: 56px;
+    }
+
+    .pillar-card {
+      background: var(--card-2);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .pillar-card h3 {
+      font-size: 1.375rem;
+      font-weight: 500;
+    }
+
+    .pillar-card p {
+      color: var(--text-muted);
+      font-size: 0.9375rem;
+      line-height: 1.55;
+    }
+
+    .manifesto-quote {
+      max-width: 768px;
+      margin: 0 auto;
+      background: var(--card-2);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 36px 32px;
+      text-align: center;
+    }
+
+    .manifesto-quote blockquote {
+      font-family: var(--serif);
+      font-size: clamp(1.35rem, 2.6vw, 1.75rem);
+      font-weight: 500;
+      line-height: 1.35;
+      color: var(--text);
+      margin-bottom: 14px;
+    }
+
+    .manifesto-quote cite {
+      font-style: normal;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--accent-soft);
+    }
+
+    /* Contact / Contacto */
+    .contact {
+      padding: 96px 0;
+      background:
+        radial-gradient(ellipse 80% 100% at 50% 100%, rgba(168, 30, 75, 0.22), rgba(168, 30, 75, 0) 70%),
+        var(--bg-base);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 5fr 7fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .contact-info h2 {
+      font-size: clamp(2.1rem, 4.2vw, 3.25rem);
+      font-weight: 600;
+      margin: 14px 0 18px;
+    }
+
+    .contact-info > p {
+      color: var(--text-muted);
+      font-size: 1.0625rem;
+      margin-bottom: 32px;
+    }
+
+    .contact-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .contact-item {
+      background: var(--card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .contact-item-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius-btn);
+      background: var(--card-2);
+      border: 1px solid var(--border-strong);
+      color: var(--accent-soft);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .contact-item-label {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .contact-item-value {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .testimonial-box {
+      background: var(--card-2);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 24px;
+    }
+
+    .stars {
+      display: flex;
+      gap: 4px;
+      color: var(--accent-soft);
+      margin-bottom: 10px;
+    }
+
+    .testimonial-box p {
+      font-size: 0.9375rem;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .testimonial-author {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    /* Form */
+    .contact-form-card {
+      background: var(--card);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 40px;
+      box-shadow: 0 24px 56px rgba(0, 0, 0, 0.35);
+    }
+
+    .form-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .field label,
+    .field-legend {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--text);
+      text-transform: uppercase;
+    }
+
+    .field input[type="text"],
+    .field input[type="email"],
+    .field textarea {
+      width: 100%;
+      background: var(--card-input);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-btn);
+      padding: 14px 16px;
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.5;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .field input::placeholder,
+    .field textarea::placeholder {
+      color: rgba(243, 205, 215, 0.55);
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--accent-soft);
+      background: #461430;
+    }
+
+    .field textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .service-pills-group {
+      border: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .service-pills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill-checkbox {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      min-height: 38px;
+      padding: 7px 14px;
+      border-radius: 9999px;
+      background: var(--card-input);
+      border: 1px solid var(--border-strong);
+      color: var(--text-muted);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      cursor: pointer;
+      user-select: none;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .pill-checkbox input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .pill-checkbox.checked,
+    .pill-checkbox:has(input:checked) {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    .pill-checkbox:has(input:focus-visible) {
+      outline: 3px solid var(--accent-soft);
+      outline-offset: 2px;
+    }
+
+    .btn-submit {
+      width: 100%;
+      min-height: 52px;
+      font-size: 1rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--bg-footer);
+      border-top: 1px solid var(--border);
+      padding: 64px 0 36px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1.4fr;
+      gap: 48px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid #3e122b;
+    }
+
+    .footer-brand p {
+      color: var(--text-muted);
+      font-size: 0.9375rem;
+      margin-top: 16px;
+      max-width: 360px;
+    }
+
+    .footer-col h4 {
+      font-family: var(--sans);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--text);
+      margin-bottom: 16px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+    }
+
+    .footer-social-desc {
+      color: var(--text-muted);
+      font-size: 0.875rem;
+      margin-bottom: 16px;
+    }
+
+    .social-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .social-pill {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      background: var(--card-2);
+      border: 1px solid var(--border-soft);
+      color: var(--text-muted);
+      font-size: 0.75rem;
+      font-weight: 700;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .social-pill:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    .footer-bottom {
+      padding-top: 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    .footer-tagline {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--accent-soft);
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-mosaic {
+        max-width: 520px;
+        margin: 0 auto;
+      }
+
+      .hero-float-stat {
+        right: 12px;
+      }
+
+      .hero-float-story {
+        left: 12px;
+      }
+
+      .pillars-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .service-card.span-7,
+      .service-card.span-5,
+      .service-card.span-4 {
+        grid-column: span 6;
+      }
+
+      .service-card.featured {
+        grid-column: span 12;
+      }
+
+      .case-card.span-7,
+      .case-card.span-5 {
+        grid-column: span 6;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .header-inner {
+        padding: 0 20px;
+      }
+
+      .main-nav,
+      .header-cta {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .hero {
+        padding: 112px 0 72px;
+      }
+
+      .hero-stats {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-float-stat {
+        position: static;
+        margin-top: 12px;
+      }
+
+      .hero-float-story {
+        position: static;
+        max-width: none;
+        margin-top: 12px;
+      }
+
+      .hero-mosaic {
+        padding-bottom: 0;
+      }
+
+      .about-collage,
+      .pillars-3,
+      .pillars-4,
+      .form-row-2,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .collage-col.offset {
+        margin-top: 0;
+      }
+
+      .service-card.span-7,
+      .service-card.span-5,
+      .service-card.span-4,
+      .service-card.featured,
+      .case-card.span-7,
+      .case-card.span-5 {
+        grid-column: span 12;
+      }
+
+      .services-callout {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 28px 24px;
+      }
+
+      .contact-form-card {
+        padding: 24px 20px;
+      }
+
+      .case-media img {
+        height: 280px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navegación fija superior -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#inicio" class="brand" aria-label="YERENZI Inicio">
+        <img src="img/logo-yerenzi.png" alt="Isotipo YERENZI">
+        <span class="brand-name">YERENZI</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#inicio" class="active">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#portafolio">Portafolio</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <a href="#contacto" class="btn btn-primary header-cta">Hablemos de tu proyecto</a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-nav">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Menú móvil">
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#portafolio">Portafolio</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#contacto" class="btn btn-primary">Hablemos de tu proyecto</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SECCIÓN 1: HERO / INICIO -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1 class="hero-title">
+            <span class="lead-line">Tu marca me está llamando</span>
+            Creamos contenido que conecta, comunica y hace destacar tu negocio
+          </h1>
+          <p class="hero-desc">
+            En Yerenzi ayudamos a marcas contemporáneas y negocios con alma a comunicar su esencia auténtica mediante contenido creativo, dirección de arte editorial y producción audiovisual de alto impacto.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#servicios" class="btn btn-primary">
+              Conoce nuestros servicios
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4"/>
+              </svg>
+            </a>
+            <a href="#portafolio" class="btn btn-secondary">
+              Ver portafolio
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffb2bc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="3"/>
+                <circle cx="8.5" cy="8.5" r="1.5"/>
+                <path d="M21 15l-5-5L5 21"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-card">
+              <div class="stat-number">+180K</div>
+              <div class="stat-label">Alcance orgánico</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">4.8x</div>
+              <div class="stat-label">Retención media</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">+140</div>
+              <div class="stat-label">Marcas exclusivas</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-mosaic">
+          <div class="hero-visual-card">
+            <img src="img/hero-showcase.jpg" alt="Dirección de arte y empaque editorial de Yerenzi">
+            <div class="floating-overlay-badge">
+              <div class="badge-left">
+                <div class="badge-icon-circle" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="badge-title">Dirección de Arte</div>
+                  <div class="badge-sub">Editorial &amp; Social First</div>
+                </div>
+              </div>
+              <span class="year-pill">2024</span>
+            </div>
+          </div>
+
+          <div class="hero-float-stat">
+            <div class="badge-icon-circle" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+                <polyline points="17 6 23 6 23 12"/>
+              </svg>
+            </div>
+            <div>
+              <div class="stat-label">Engagement</div>
+              <div class="stat-number" style="font-size:1.25rem;margin:0;">+340%</div>
+            </div>
+          </div>
+
+          <div class="hero-float-story">
+            <div class="story-head">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#ffd9dd" aria-hidden="true">
+                <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/>
+              </svg>
+              STORYTELLING
+            </div>
+            <p>Visuales creados para enamorar en los primeros 3 segundos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: NOSOTROS -->
+    <section id="nosotros" class="about">
+      <div class="container about-grid">
+        <div class="about-collage">
+          <div class="collage-col">
+            <div class="collage-img-card">
+              <img src="img/hero-showcase.jpg" alt="Producción editorial y empaques creativos Yerenzi">
+            </div>
+            <div class="bespoke-card">
+              <div class="bespoke-head">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffb2bc" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M12 8v4l3 3"/>
+                </svg>
+                Bespoke Production
+              </div>
+              <p>Cuidamos cada microdetalle de la composición: texturas cromáticas, ritmo visual, tipografías y el alma de tu marca.</p>
+            </div>
+          </div>
+
+          <div class="collage-col offset">
+            <div class="loyalty-card">
+              <div class="loyalty-num">98%</div>
+              <p>Tasa de fidelidad y recomendación directa</p>
+            </div>
+            <div class="collage-img-card">
+              <img src="img/estudio-creativo.jpg" alt="Sesión de dirección de arte en estudio creativo">
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="pill-tag">Esencia Yerenzi</span>
+          <h2>Transformamos visiones en universos visuales memorables.</h2>
+          <p>
+            Somos una agencia creativa boutique concebida para marcas que no se conforman con lo convencional. Fusionamos sensibilidad editorial, dirección de arte cinematográfica y estrategia de crecimiento orgánico en redes sociales.
+          </p>
+          <p>
+            Diseñamos identidades vivas que detienen el scroll diario y convierten a simples espectadores en una comunidad fiel y apasionada por tu propuesta de valor.
+          </p>
+
+          <div class="pillars-3">
+            <div class="pillar-mini">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 2l3 7h7l-5.5 4.5 2 7L12 16l-6.5 4.5 2-7L2 9h7z"/>
+              </svg>
+              <h3>100% a medida</h3>
+              <p>Sin plantillas genéricas. Concepto exclusivo para ti.</p>
+            </div>
+
+            <div class="pillar-mini">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+              <h3>+140 Marcas</h3>
+              <p>De moda, lifestyle, bienestar y gastronomía de autor.</p>
+            </div>
+
+            <div class="pillar-mini">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+              </svg>
+              <h3>98% Éxito</h3>
+              <p>Acompañamiento cercano y metas medibles.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: SERVICIOS -->
+    <section id="servicios" class="services">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="pill-tag">Nuestras Especialidades</span>
+          <h2>Soluciones Creativas Diseñadas para Trascender</h2>
+          <p>Cada servicio combina sofisticación visual y precisión de conversión comercial para catapultar el deseo de compra.</p>
+        </div>
+
+        <div class="bento-services">
+          <!-- Servicio 1 -->
+          <article class="service-card span-7">
+            <div>
+              <div class="service-icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="7" height="7" rx="1"/>
+                  <rect x="14" y="3" width="7" height="7" rx="1"/>
+                  <rect x="3" y="14" width="7" height="7" rx="1"/>
+                  <rect x="14" y="14" width="7" height="7" rx="1"/>
+                </svg>
+              </div>
+              <span class="service-kicker">01 · SOCIAL ARCHITECTURE</span>
+              <h3>Diseño de publicaciones para redes sociales</h3>
+              <p>Carrousels curatoriales de alto valor, feed estético armonioso, infografías educativas con tipografías exclusivas y templates personalizados que elevan de inmediato la percepción de tu firma.</p>
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Carrousels Curatoriales</span>
+              <span class="service-tag">Feed Harmónico</span>
+              <span class="service-tag">Templates Vectoriales</span>
+            </div>
+          </article>
+
+          <!-- Servicio 2 -->
+          <article class="service-card span-5">
+            <div>
+              <div class="service-icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M23 7l-7 5 7 5V7z"/>
+                  <rect x="1" y="5" width="15" height="14" rx="2"/>
+                </svg>
+              </div>
+              <span class="service-kicker">02 · MOTION &amp; FILM</span>
+              <h3>Creación de contenido audiovisual</h3>
+              <p>Dirección y producción de rodajes in-situ o de estudio. Captura con óptica cinematográfica, iluminación profesional y estilismo curado para tus lanzamientos.</p>
+            </div>
+            <div class="service-tags">
+              <span class="service-tag">Rodajes de Autor</span>
+              <span class="service-tag">Fotografía Macro</span>
+            </div>
+          </article>
+
+          <!-- Servicio 3 -->
+          <article class="service-card span-4">
+            <div>
+              <div class="service-icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="5 3 19 12 5 21 5 3"/>
+                </svg>
+              </div>
+              <span class="service-kicker">03 · SHORT-FORM MASTERY</span>
+              <h3>Edición de videos y reels</h3>
+              <p>Formatos verticales 9:16 optimizados para TikTok y Reels. Hooks magnéticos en los primeros 3 segundos, subtítulos cinemáticos dinámicos y color grading aterciopelado.</p>
+            </div>
+            <a href="#contacto" class="service-link-note">
+              Hooks persuasivos
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Servicio 4 -->
+          <article class="service-card span-4">
+            <div>
+              <div class="service-icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                </svg>
+              </div>
+              <span class="service-kicker">04 · IDENTITY &amp; PRINT</span>
+              <h3>Diseño gráfico y comunicación visual</h3>
+              <p>Identidad visual coherente: kits de lanzamiento para prensa y creadores, guías cromáticas, tipografía con jerarquía impecable y packaging digital.</p>
+            </div>
+            <a href="#contacto" class="service-link-note">
+              Kits de lanzamiento
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Servicio 5 (Destacado) -->
+          <article class="service-card span-4 featured">
+            <div>
+              <div class="service-icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                </svg>
+              </div>
+              <span class="service-kicker">05 · OMNICHANNEL 360°</span>
+              <h3>Creación de contenido para marcas</h3>
+              <p>Campañas completas de storytelling inmersivo, gestión de activaciones con microinfluencers afines, y dirección creativa mensual para posicionamiento de culto.</p>
+            </div>
+            <a href="#contacto" class="service-link-note" style="color:#ffd9dd;">
+              Campañas 360°
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+
+        <div class="services-callout">
+          <div>
+            <h4>¿Buscas una solución integral para este trimestre?</h4>
+            <p>Diseñamos paquetes personalizados combinando fotografía, reels y gestión editorial continua.</p>
+          </div>
+          <a href="#contacto" class="btn btn-primary">Explorar planes y paquetes a medida</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: PORTAFOLIO -->
+    <section id="portafolio" class="portfolio">
+      <div class="container">
+        <div class="portfolio-header">
+          <div>
+            <span class="pill-tag">Trabajo Reciente</span>
+            <h2>Proyectos que Inspiran y Generan Resultados</h2>
+          </div>
+
+          <div class="filter-chips" role="group" aria-label="Filtrar proyectos por categoría">
+            <button type="button" class="filter-btn active" data-filter="todos">Todos</button>
+            <button type="button" class="filter-btn" data-filter="campanas">Campañas</button>
+            <button type="button" class="filter-btn" data-filter="reels">Reels &amp; Video</button>
+            <button type="button" class="filter-btn" data-filter="editorial">Editorial &amp; Feed</button>
+          </div>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Caso 1 -->
+          <article class="case-card span-7" data-category="editorial">
+            <div class="case-media">
+              <img src="img/maison-rose.jpg" alt="Maison Rosé — Rebranding de Contenido y Unboxing de Lujo">
+              <span class="case-badge-cat">Editorial &amp; Packaging</span>
+              <span class="case-badge-metric">+320% Interacción</span>
+            </div>
+            <div class="case-body">
+              <div class="case-meta">
+                <span class="case-kicker">REBRANDING &amp; CONTENIDO</span>
+                <span class="case-year">Lanzamiento Colección 2024</span>
+              </div>
+              <h3>Maison Rosé — Rebranding de Contenido &amp; Unboxing de Lujo</h3>
+              <p>Dirección de arte integral para presentación de productos, experiencia sensorial de empaque y serie de contenidos editoriales que multiplicaron las conversiones directas por mensaje privado.</p>
+              <div class="case-footer">
+                <span>1.2M Impresiones • 45% Aumento en Conversión Directa</span>
+                <a href="#contacto" class="case-arrow" aria-label="Consultar proyecto similar a Maison Rosé">↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Caso 2 -->
+          <article class="case-card span-5" data-category="campanas">
+            <div class="case-media">
+              <img src="img/segun-mis-calculos.jpg" alt="Campaña conceptual Según Mis Cálculos de Yerenzi">
+              <span class="case-badge-cat">Campaña Conceptual</span>
+              <span class="case-badge-metric">1.2M Vistas</span>
+            </div>
+            <div class="case-body">
+              <div class="case-meta">
+                <span class="case-kicker">CAMPAÑA VIRAL B2B</span>
+              </div>
+              <h3>"Según Mis Cálculos" — Estrategia de Contenido Yerenzi</h3>
+              <p>Concepto visual disruptivo para marcas de diseño: transformar métricas aburridas en piezas de deseo con humor inteligente y estética de archivo.</p>
+              <div class="case-footer">
+                <span>+8,400 Compartidos orgánicos</span>
+                <a href="#contacto" class="case-arrow" aria-label="Consultar campaña conceptual similar">↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Caso 3 -->
+          <article class="case-card span-5" data-category="reels">
+            <div class="case-media">
+              <img src="img/aura-jewelry.jpg" alt="Aura Jewelry — Estrategia Audiovisual y Micro-Historias">
+              <span class="case-badge-cat">Reels &amp; Short Form</span>
+              <span class="case-badge-metric">+480% Guardados</span>
+            </div>
+            <div class="case-body">
+              <div class="case-meta">
+                <span class="case-kicker">AUDIOVISUAL &amp; MOTION</span>
+              </div>
+              <h3>Aura Jewelry — Estrategia Audiovisual &amp; Micro-Historias</h3>
+              <p>Producción de 24 micro-reels cinematográficos con foco en el brillo, proceso artesanal y hooks hipnóticos para Instagram y TikTok.</p>
+              <div class="case-footer">
+                <span>CPA reducido un -38%</span>
+                <a href="#contacto" class="case-arrow" aria-label="Consultar producción audiovisual similar">↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Caso 4 -->
+          <article class="case-card span-7" data-category="campanas">
+            <div class="case-media contained">
+              <img src="img/brand-experience.jpg" alt="Creative &amp; Social Solutions — Identidad Táctil para Creadores">
+              <span class="case-badge-cat">Campañas de Marca</span>
+              <span class="case-badge-metric">100% Sold Out</span>
+            </div>
+            <div class="case-body">
+              <div class="case-meta">
+                <span class="case-kicker">BRAND EXPERIENCE</span>
+                <span class="case-year">Ecosistema Físico + Digital</span>
+              </div>
+              <h3>Creative &amp; Social Solutions — Identidad Táctil para Creadores</h3>
+              <p>Diseño de kits de bienvenida y empaques modulares para campañas de embajadores, logrando que el 94% de los destinatarios compartieran un unboxing orgánico en menos de 24 horas.</p>
+              <div class="case-footer">
+                <span>+650K Alcance orgánico en TikTok • Top 1% Guardados</span>
+                <a href="#contacto" class="case-arrow" aria-label="Consultar campaña de marca similar">↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 5: DIFERENCIAL / ¿POR QUÉ ELEGIRNOS? -->
+    <section id="diferencial" class="differential">
+      <div class="container">
+        <div class="diff-header">
+          <span class="pill-tag">Diferencial Yerenzi</span>
+          <h2>¿Por qué elegirnos?</h2>
+          <p>No operamos como una fábrica de contenido en serie. Somos un atelier de dirección de arte que protege la reputación visual de tu marca como si fuera propia.</p>
+        </div>
+
+        <div class="pillars-4">
+          <article class="pillar-card">
+            <div class="service-icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/>
+              </svg>
+            </div>
+            <h3>Creatividad Editorial Exclusiva</h3>
+            <p>Diseños conceptuales únicos que destacan sobre las plantillas genéricas de Canva. Cada pieza transmite lujo accesible y sofisticación contemporánea.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="service-icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+            </div>
+            <h3>Obsesión por el Detalle</h3>
+            <p>Cada tipografía, espacio negativo, curva cromática y transición de video responde a una rigurosa intención estética y estratégica.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="service-icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+            </div>
+            <h3>Comunicación Cercana &amp; Fluida</h3>
+            <p>Acompañamiento directo con los directores de arte sin intermediarios burocráticos. Respuestas rápidas, entregas a tiempo y transparencia total.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="service-icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </div>
+            <h3>Contenido 100% Personalizado</h3>
+            <p>Estrategias minuciosamente adaptadas a la voz, los valores y la psicología de compra de tu público objetivo, aumentando la lealtad de tu tribu.</p>
+          </article>
+        </div>
+
+        <div class="manifesto-quote">
+          <blockquote>"El buen contenido no interrumpe el día de las personas; se convierte en lo que ellos eligen disfrutar."</blockquote>
+          <cite>— MANIFIESTO YERENZI</cite>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 6: CONTACTO -->
+    <section id="contacto" class="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="pill-tag">Hablemos</span>
+          <h2>Hagamos algo increíble juntos.</h2>
+          <p>Cuéntanos sobre tu marca o proyecto. Diseñaremos una propuesta a tu medida para llevar tus redes sociales y tu narrativa visual al siguiente nivel de excelencia.</p>
+
+          <div class="contact-cards">
+            <div class="contact-item">
+              <div class="contact-item-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-item-label">ESCRÍBENOS DIRECTAMENTE</span>
+                <a href="mailto:hola@yerenzi.com" class="contact-item-value">hola@yerenzi.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <line x1="2" y1="12" x2="22" y2="12"/>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-item-label">PRESENCIA INTERNACIONAL</span>
+                <span class="contact-item-value">Madrid · Ciudad de México · Global</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-item-label">TIEMPO DE RESPUESTA</span>
+                <span class="contact-item-value">Menos de 24 horas laborables</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-box">
+            <div class="stars" aria-label="Calificación 5 de 5 estrellas">
+              <span aria-hidden="true">★ ★ ★ ★ ★</span>
+            </div>
+            <p>"Trabajar con Yerenzi transformó cómo nos perciben nuestros clientes de lujo. Lograron plasmar exactamente lo que sentíamos."</p>
+            <div class="testimonial-author">— Sofía Valdés, Fundadora de Maison Rosé</div>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <!-- IMPORTANTE PARA HANNA:
+               Cambia "TU_CODIGO" por tu código real de Formspree (por ejemplo: https://formspree.io/f/abcd1234)
+               para que los mensajes lleguen directo a tu correo. -->
+          <form class="form-grid" action="https://formspree.io/f/TU_CODIGO" method="POST">
+            <div class="form-row-2">
+              <div class="field">
+                <label for="nombre">Nombre completo *</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. Valentina Morales" required>
+              </div>
+              <div class="field">
+                <label for="correo">Correo electrónico *</label>
+                <input type="email" id="correo" name="correo" placeholder="valentina@tumarca.com" required>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="marca">Nombre de la marca o empresa *</label>
+              <input type="text" id="marca" name="marca" placeholder="Ej. Aura Atelier / Estudio 84" required>
+            </div>
+
+            <fieldset class="service-pills-group">
+              <legend class="field-legend">¿Qué servicios te interesan?</legend>
+              <div class="service-pills-list">
+                <label class="pill-checkbox">
+                  <input type="checkbox" name="servicios[]" value="Diseño de Redes" checked>
+                  <span>Diseño de Redes</span>
+                </label>
+                <label class="pill-checkbox">
+                  <input type="checkbox" name="servicios[]" value="Reels &amp; Video" checked>
+                  <span>Reels &amp; Video</span>
+                </label>
+                <label class="pill-checkbox">
+                  <input type="checkbox" name="servicios[]" value="Producción Audiovisual">
+                  <span>Producción Audiovisual</span>
+                </label>
+                <label class="pill-checkbox">
+                  <input type="checkbox" name="servicios[]" value="Diseño Gráfico">
+                  <span>Diseño Gráfico</span>
+                </label>
+                <label class="pill-checkbox">
+                  <input type="checkbox" name="servicios[]" value="Campaña 360°">
+                  <span>Campaña 360°</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label for="mensaje">Cuéntanos sobre tu visión y objetivos actuales *</label>
+              <textarea id="mensaje" name="mensaje" placeholder="Describe qué buscas lograr con tus redes, lanzamientos previstos o la fecha estimada en la que te gustaría comenzar..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">
+              Enviar propuesta de proyecto
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="brand">
+            <img src="img/logo-yerenzi.png" alt="Isotipo YERENZI">
+            <span class="brand-name">YERENZI</span>
+          </a>
+          <p>Agencia boutique creativa especializada en alta dirección de contenido editorial, estética visual y crecimiento estratégico para marcas de lujo y lifestyle contemporáneo.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>NAVEGACIÓN</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#servicios">Servicios de Marketing</a></li>
+            <li><a href="#portafolio">Portafolio Editorial</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>CONÉCTATE</h4>
+          <p class="footer-social-desc">Sigue nuestra curaduría visual y backstage creativo en plataformas globales.</p>
+          <!-- IMPORTANTE PARA HANNA: Reemplaza "#" por los enlaces reales de tus redes sociales -->
+          <div class="social-pills">
+            <a href="#" class="social-pill" aria-label="Instagram de YERENZI">Instagram</a>
+            <a href="#" class="social-pill" aria-label="TikTok de YERENZI">TikTok</a>
+            <a href="#" class="social-pill" aria-label="Behance de YERENZI">Behance</a>
+            <a href="#" class="social-pill" aria-label="Pinterest de YERENZI">Pinterest</a>
+            <a href="#" class="social-pill" aria-label="LinkedIn de YERENZI">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2024 YERENZI Creative Studio. Todos los derechos reservados.</span>
+        <span class="footer-tagline">HAUTE SOCIAL &amp; EDITORIAL MARKETING</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Menú móvil
+    const menuBtn = document.querySelector('.menu-toggle');
+    const mobileNav = document.getElementById('mobile-nav');
+    if (menuBtn && mobileNav) {
+      menuBtn.addEventListener('click', () => {
+        const isOpen = mobileNav.classList.toggle('open');
+        menuBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+      mobileNav.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileNav.classList.remove('open');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+
+    // Filtro interactivo de portafolio
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const caseCards = document.querySelectorAll('.case-card');
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        caseCards.forEach(card => {
+          const match = filter === 'todos' || card.dataset.category === filter;
+          card.classList.toggle('hidden-by-filter', !match);
+        });
+      });
+    });
+
+    // Respaldo visual de checkboxes para navegadores sin :has()
+    document.querySelectorAll('.pill-checkbox input').forEach(input => {
+      const sync = () => input.parentElement.classList.toggle('checked', input.checked);
+      sync();
+      input.addEventListener('change', sync);
+    });
+  </script>
+</body>
+</html>
